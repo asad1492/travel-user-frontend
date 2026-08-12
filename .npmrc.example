@@ -1,0 +1,4 @@
+# Copy to .npmrc for local installs from GitHub Packages.
+# Do not commit a real token. Use a GitHub PAT with read:packages scope.
+@asad1492:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}
